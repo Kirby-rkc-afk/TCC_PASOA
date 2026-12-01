@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse all upcoming and past PASOA events at Tiwi Community College, College of Business Education." />
+  <title>Events | PASOA – Tiwi Community College CBE</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__brand" aria-label="PASOA Home">
+        <img src="img/tcc-seal.png" alt="Tiwi Community College Seal" class="navbar__logo" width="54" height="54" />
+        <img src="img/pasoa-seal.png" alt="PASOA Organization Seal" class="navbar__logo" width="54" height="54" />
+        <div class="navbar__brand-text">
+          <span class="navbar__brand-name">PASOA</span>
+          <span class="navbar__brand-sub">Tiwi Community College · CBE</span>
+        </div>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="navbar__toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="navbar__toggle-label" aria-hidden="true">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </label>
+
+      <nav aria-label="Primary navigation">
+        <ul class="navbar__nav" role="list">
+          <li><a href="index.html"      class="navbar__link">Home</a></li>
+          <li><a href="about.html"      class="navbar__link">About</a></li>
+          <li><a href="officers.html"   class="navbar__link">Officers</a></li>
+          <li><a href="events.html"     class="navbar__link active">Events</a></li>
+          <li><a href="news.html"       class="navbar__link">News</a></li>
+          <li><a href="gallery.html"    class="navbar__link">Gallery</a></li>
+          <li><a href="membership.html" class="navbar__link">Membership</a></li>
+          <li><a href="faq.html"        class="navbar__link">FAQ</a></li>
+          <li><a href="contact.html"    class="navbar__link">Contact</a></li>
+          <li><a href="membership.html" class="btn btn--primary navbar__cta">Join Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="hero" aria-labelledby="events-hero-heading">
+      <div class="container">
+        <h1 class="hero__title" id="events-hero-heading">PASOA <span>Events</span></h1>
+        <p class="hero__desc">
+          Academic seminars, community outreach, sports fests, cultural nights, and business competitions —
+          there's always something happening at PASOA.
+        </p>
+        <nav class="hero__breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">Events</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="section section--light" aria-labelledby="upcoming-heading">
+      <div class="container">
+
+        <!-- Filter Bar -->
+        <div class="events-filter" role="toolbar" aria-label="Filter events by category">
+          <button class="filter-btn active" type="button">All Events</button>
+          <button class="filter-btn" type="button">Academic</button>
+          <button class="filter-btn" type="button">Social</button>
+          <button class="filter-btn" type="button">Community</button>
+          <button class="filter-btn" type="button">Sports</button>
+          <button class="filter-btn" type="button">Cultural</button>
+        </div>
+
+        <h2 class="section__title text-left mb-xl" id="upcoming-heading">Upcoming Events</h2>
+
+        <div class="events-grid">
+
+          <article class="event-card">
+            <div class="event-card__header">
+              <div class="event-card__date-box">
+                <div class="event-card__day">15</div>
+                <div class="event-card__month">Jan</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Academic</div>
+                <h3 class="event-card__title">Business Leadership Summit 2026</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Time:</strong> 8:00 AM – 5:00 PM</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Main Gymnasium</span>
+              </div>
+              <p class="event-card__desc">A day-long summit with keynote speakers, entrepreneurship workshops, and the Student Leadership Awards Ceremony open to all CBE students.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--gold">Free for Members</span>
+              <a href="details.html" class="btn btn--dark">View Details</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__header">
+              <div class="event-card__date-box">
+                <div class="event-card__day">22</div>
+                <div class="event-card__month">Jan</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Social</div>
+                <h3 class="event-card__title">PASOA Foundation Day Celebration</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Time:</strong> 9:00 AM – 9:00 PM</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Covered Court</span>
+              </div>
+              <p class="event-card__desc">Our 7th founding anniversary — cultural presentations, alumni talks, sports, and a grand thanksgiving dinner for all PASOA members.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--black">Members Only</span>
+              <a href="details.html" class="btn btn--dark">View Details</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__header">
+              <div class="event-card__date-box">
+                <div class="event-card__day">05</div>
+                <div class="event-card__month">Feb</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Community</div>
+                <h3 class="event-card__title">Outreach Program – Tiwi Proper</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Time:</strong> 7:00 AM – 3:00 PM</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> Tiwi Proper Barangay Hall</span>
+              </div>
+              <p class="event-card__desc">Quarterly extension service – distributing livelihood kits, free business consulting, and supporting local micro-entrepreneurs in the community.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--gold">Open to All</span>
+              <a href="details.html" class="btn btn--dark">View Details</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__header">
+              <div class="event-card__date-box">
+                <div class="event-card__day">14</div>
+                <div class="event-card__month">Feb</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Social</div>
+                <h3 class="event-card__title">Valentines Charity Drive &amp; Bazaar</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Time:</strong> 10:00 AM – 6:00 PM</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Quadrangle</span>
+              </div>
+              <p class="event-card__desc">PASOA's annual charity bazaar featuring student-made products, food stalls, and fun booths – proceeds go to the PASOA Scholarship Fund.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--gold">Open to All</span>
+              <a href="details.html" class="btn btn--dark">View Details</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__header">
+              <div class="event-card__date-box">
+                <div class="event-card__day">28</div>
+                <div class="event-card__month">Feb</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Academic</div>
+                <h3 class="event-card__title">CBE Business Plan Competition 2026</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Time:</strong> 8:00 AM – 4:00 PM</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Audio-Visual Room</span>
+              </div>
+              <p class="event-card__desc">The annual inter-year business plan competition open to all CBE students. Teams pitch their business ideas to a panel of industry judges. Winners advance to regional competition.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--gold">Free for Members</span>
+              <a href="details.html" class="btn btn--dark">View Details</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__header">
+              <div class="event-card__date-box">
+                <div class="event-card__day">15</div>
+                <div class="event-card__month">Mar</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Sports</div>
+                <h3 class="event-card__title">PASOA Sports Fest 2026</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Time:</strong> 7:00 AM – 6:00 PM</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Sports Complex</span>
+              </div>
+              <p class="event-card__desc">The CBE intra-college sports fest featuring basketball, volleyball, badminton, and chess. All PASOA members are encouraged to participate and show their sportsmanship.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--black">Members Only</span>
+              <a href="details.html" class="btn btn--dark">View Details</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Past Events -->
+        <hr class="divider" />
+        <h2 class="section__title text-left mb-xl" id="past-heading">Past Events</h2>
+        <div class="events-grid">
+
+          <article class="event-card" aria-label="Past event">
+            <div class="event-card__header event-card--past">
+              <div class="event-card__date-box">
+                <div class="event-card__day">10</div>
+                <div class="event-card__month">Nov</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Academic</div>
+                <h3 class="event-card__title">1st Sem General Assembly</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Held:</strong> November 10, 2025</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC AVR</span>
+              </div>
+              <p class="event-card__desc">The 1st Semester General Assembly with 320 members in attendance. Budget presentation, event calendar approval, and officer accountability reports were discussed.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--black">Completed</span>
+              <a href="gallery.html" class="btn btn--dark">View Gallery</a>
+            </div>
+          </article>
+
+          <article class="event-card" aria-label="Past event">
+            <div class="event-card__header event-card--past">
+              <div class="event-card__date-box">
+                <div class="event-card__day">25</div>
+                <div class="event-card__month">Oct</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Cultural</div>
+                <h3 class="event-card__title">Linggo ng Wika Celebration</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Held:</strong> October 25, 2025</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Stage</span>
+              </div>
+              <p class="event-card__desc">PASOA's celebration of Filipino Language Month with essay-writing contests, declamation, and an exhibit of Filipino business success stories.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--black">Completed</span>
+              <a href="gallery.html" class="btn btn--dark">View Gallery</a>
+            </div>
+          </article>
+
+          <article class="event-card" aria-label="Past event">
+            <div class="event-card__header event-card--past">
+              <div class="event-card__date-box">
+                <div class="event-card__day">30</div>
+                <div class="event-card__month">Sep</div>
+              </div>
+              <div class="event-card__header-info">
+                <div class="event-card__category">Academic</div>
+                <h3 class="event-card__title">Industry Linkage Forum 2025</h3>
+              </div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="event-card__meta-item"><strong>Held:</strong> September 30, 2025</span>
+                <span class="event-card__meta-item"><strong>Venue:</strong> TCC Gymnasium</span>
+              </div>
+              <p class="event-card__desc">Forum connecting 150 CBE students with 12 regional business partners for internship and job opportunity discussions. Featured speakers from Legazpi City's BPO and finance sectors.</p>
+            </div>
+            <div class="event-card__footer">
+              <span class="badge badge--black">Completed</span>
+              <a href="gallery.html" class="btn btn--dark">View Gallery</a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" aria-labelledby="events-cta-heading">
+      <div class="container text-center">
+        <h2 class="cta-banner__title" id="events-cta-heading">Never Miss an <span>Event</span></h2>
+        <p class="cta-banner__desc">
+          PASOA members get priority registration, free admission to select events, and event updates directly in their inbox.
+        </p>
+        <div class="hero__actions">
+          <a href="membership.html" class="btn btn--primary">Join PASOA Today</a>
+          <a href="contact.html"    class="btn btn--outline-white">Subscribe to Updates</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__main">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <div class="footer__brand">
+              <img src="img/tcc-seal.png" alt="Tiwi Community College Seal" class="navbar__logo" width="54" height="54" />
+              <img src="img/pasoa-seal.png" alt="PASOA Organization Seal" class="navbar__logo" width="54" height="54" />
+              <div class="footer__brand-text"><div class="footer__brand-name">PASOA</div><div class="footer__brand-sub">Tiwi Community College · CBE</div></div>
+            </div>
+            <p class="footer__about">The official student organization of the College of Business Education at Tiwi Community College, Albay.</p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <h3 class="footer__col-title">Quick Links</h3>
+            <ul class="footer__links" role="list">
+              <li><a href="index.html"      class="footer__link">Home</a></li>
+              <li><a href="about.html"      class="footer__link">About PASOA</a></li>
+              <li><a href="officers.html"   class="footer__link">Officers</a></li>
+              <li><a href="events.html"     class="footer__link">Events</a></li>
+              <li><a href="news.html"       class="footer__link">News &amp; Announcements</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Footer secondary navigation">
+            <h3 class="footer__col-title">More</h3>
+            <ul class="footer__links" role="list">
+              <li><a href="gallery.html"    class="footer__link">Photo Gallery</a></li>
+              <li><a href="membership.html" class="footer__link">Membership</a></li>
+              <li><a href="faq.html"        class="footer__link">FAQs</a></li>
+              <li><a href="contact.html"    class="footer__link">Contact Us</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h3 class="footer__col-title">Contact</h3>
+            <div class="footer__contact-item"><span class="footer__contact-label">Address:</span><span>Tiwi Community College, Tiwi, Albay 4513</span></div>
+            <div class="footer__contact-item"><span class="footer__contact-label">Email:</span><span>pasoa.tcc@gmail.com</span></div>
+            <div class="footer__contact-item"><span class="footer__contact-label">Mobile:</span><span>+63 912 345 6789</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">&copy; 2026 <span>PASOA</span> – Tiwi Community College, College of Business Education. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="faq.html" class="footer__bottom-link">Privacy Policy</a>
+          <a href="faq.html" class="footer__bottom-link">Terms of Use</a>
+          <a href="contact.html" class="footer__bottom-link">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

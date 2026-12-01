@@ -1,0 +1,11 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# AI tooling, skills & internal design docs (keep repo clean: HTML, CSS, fonts, images only)
+.agent/
+.agents/
+.gemini/
+.impeccable/
+PRODUCT.md
+DESIGN.md
