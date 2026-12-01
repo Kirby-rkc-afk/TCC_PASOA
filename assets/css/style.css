@@ -2537,6 +2537,8 @@ button, input, select, textarea {
     top: var(--nav-height);
     left: 0;
     right: 0;
+    max-height: calc(100vh - var(--nav-height));
+    overflow-y: auto;
     background-color: var(--clr-black);
     border-bottom: 3px solid var(--clr-gold);
     flex-direction: column;
@@ -2624,11 +2626,26 @@ button, input, select, textarea {
     --sp-4xl: 3rem;
   }
 
-  .hero__title { font-size: var(--fs-xl); }
-  .hero__desc  { font-size: var(--fs-base); }
+  .container {
+    padding-left: 1.125rem;
+    padding-right: 1.125rem;
+  }
+
+  .hero__title { font-size: var(--fs-xl); line-height: 1.2; }
+  .hero__desc  { font-size: 0.95rem; line-height: 1.65; }
   .hero__actions { flex-direction: column; align-items: center; }
+  .hero__actions .btn { width: 100%; max-width: 280px; justify-content: center; }
 
   .stats-bar__grid { grid-template-columns: repeat(2, 1fr); }
+
+  .program-ledger__item { flex-wrap: wrap; gap: var(--sp-xs); }
+
+  .leadership-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--sp-md);
+    padding: var(--sp-lg);
+  }
 
   .officers-grid { grid-template-columns: 1fr; }
 
@@ -2636,7 +2653,17 @@ button, input, select, textarea {
 
   .news-grid { grid-template-columns: 1fr; }
 
-  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: 1fr; }
+
+  .faq-item summary,
+  .faq-item__answer {
+    padding: var(--sp-md) var(--sp-lg);
+  }
+
+  .membership-form-wrap,
+  .contact-form-wrap {
+    padding: var(--sp-lg);
+  }
 
   .footer__grid { grid-template-columns: 1fr; }
 
