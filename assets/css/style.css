@@ -2523,39 +2523,68 @@ button, input, select, textarea {
 }
 
 /* --------------------------------------------------------------------------
-   RESPONSIVE — TABLET (≤ 900px)
+   RESPONSIVE — COMPACT DESKTOP / MOBILE "DESKTOP SITE" (≤ 1120px)
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1120px) {
+  .navbar__brand-sub { display: none; }
+  .navbar__logo { width: 44px; height: 44px; }
+  .navbar__nav { gap: 2px; }
+  .navbar__link {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.8125rem;
+  }
+  .navbar__cta {
+    padding: 0.5rem 0.95rem;
+    font-size: 0.78rem;
+    margin-left: var(--sp-xs);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE — TABLET & MOBILE SIDEBAR (≤ 900px)
    -------------------------------------------------------------------------- */
 
 @media (max-width: 900px) {
   :root { --sp-3xl: 3rem; --sp-4xl: 4rem; }
 
+  .navbar__inner { justify-content: flex-start; }
+
   .navbar__inner > nav { display: contents; }
 
   .navbar__toggle-label {
     display: flex;
-    margin-left: auto;
+    order: -1;
+    margin-left: 0;
+    margin-right: var(--sp-md);
+    flex-shrink: 0;
   }
 
   .navbar__nav {
-    display: none;
-    position: absolute;
+    display: flex;
+    position: fixed;
     top: var(--nav-height);
     left: 0;
-    right: 0;
-    max-height: calc(100vh - var(--nav-height));
+    bottom: 0;
+    width: 270px;
+    max-width: 82vw;
     overflow-y: auto;
     background-color: var(--clr-black);
-    border-bottom: 3px solid var(--clr-gold);
+    border-right: 3px solid var(--clr-gold);
     flex-direction: column;
     align-items: stretch;
-    padding: var(--sp-md) var(--sp-lg) var(--sp-lg);
+    padding: var(--sp-lg);
     gap: var(--sp-xs);
     box-shadow: var(--shadow-lg);
     z-index: 999;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.25s ease, visibility 0.25s ease;
   }
 
   .navbar__toggle:checked ~ nav .navbar__nav {
-    display: flex;
+    transform: translateX(0);
+    visibility: visible;
   }
 
   .navbar__toggle:checked + .navbar__toggle-label .navbar__toggle-bar:nth-child(1) {
