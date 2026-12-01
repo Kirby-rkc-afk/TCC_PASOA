@@ -2529,7 +2529,12 @@ button, input, select, textarea {
 @media (max-width: 900px) {
   :root { --sp-3xl: 3rem; --sp-4xl: 4rem; }
 
-  .navbar__toggle-label { display: flex; }
+  .navbar__inner > nav { display: contents; }
+
+  .navbar__toggle-label {
+    display: flex;
+    margin-left: auto;
+  }
 
   .navbar__nav {
     display: none;
@@ -2546,6 +2551,7 @@ button, input, select, textarea {
     padding: var(--sp-md) var(--sp-lg) var(--sp-lg);
     gap: var(--sp-xs);
     box-shadow: var(--shadow-lg);
+    z-index: 999;
   }
 
   .navbar__toggle:checked ~ nav .navbar__nav {
@@ -2565,10 +2571,19 @@ button, input, select, textarea {
   }
 
   .navbar__link {
-    padding: 0.6rem var(--sp-md);
+    display: block;
+    width: 100%;
+    padding: 0.7rem var(--sp-md);
+    text-align: left;
+  }
+
+  .navbar__link::after {
+    display: none;
   }
 
   .navbar__cta {
+    display: flex;
+    width: 100%;
     margin-left: 0;
     margin-top: var(--sp-sm);
     justify-content: center;
@@ -2671,7 +2686,8 @@ button, input, select, textarea {
 
   .membership-plans { grid-template-columns: 1fr; }
 
-  .navbar__logo { width: 44px; height: 44px; }
+  .navbar__brand { gap: var(--sp-sm); }
+  .navbar__logo { width: 42px; height: 42px; }
   .navbar__brand-sub { display: none; }
   .hero__seal--primary { width: 128px; height: 128px; }
   .hero__seal--secondary { width: 92px; height: 92px; }
